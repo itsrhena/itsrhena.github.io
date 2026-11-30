@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Rhenalyn Mecha</title>
+  <link rel="icon" href="../assets/img/MyLogo-dark.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/index.css">
+</head>
+<body class="info-page">
+  <div class="page-frame">
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg site-nav" data-bs-theme="dark" aria-label="Main navigation">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about" aria-current="page">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main class="info-main">
+      <section class="content-section about-section" id="about" aria-labelledby="about-title">
+        <h1 id="about-title">About me</h1>
+        <p class="page-intro">I’m an Information Technology student who enjoys bringing ideas to life through technology. I'm passionate about software development, UI/UX design, and exploring new ways to solve problems. I love learning, experimenting, and creating things that are not only functional but also meaningful to the people who use them. I'm always looking for opportunities to grow, improve, and turn what I learn into something useful.</p>
+        <div class="about-expertise">
+          <h2>What I do</h2>
+          <div class="info-grid">
+            <div><h3>Backend Development</h3><p>Building application logic, managing databases, and handling data to keep applications functional and reliable.</p><p class="tool-list">PHP · Python ·  SQL · MySQL</p></div>
+            <div><h3>Frontend Development</h3><p>Creating clean, responsive, and user-friendly interfaces with a focus on usability and thoughtful design.</p><p class="tool-list">HTML · CSS · JavaScript · Bootstrap</p></div>
+            <div><h3>Machine Learning</h3><p>Exploring AI and developing image classification models to solve practical problems through data and technology.</p><p class="tool-list">Python · TensorFlow · TensorFlow Lite · Google Colab</p></div>
+            <div><h3>Mobile App Development</h3><p>Developing Android applications with a focus on practical functionality, intuitive interfaces, and seamless user experiences.</p><p class="tool-list">Kotlin · Android Studio · XML · Supabase</p></div>
+          </div>
+        </div>
+      </section>
+      <section class="content-section portfolio-section" id="portfolio" aria-labelledby="portfolio-title" data-fragment-src="activities.html" aria-busy="true">
+        <p class="fragment-fallback"><a href="activities.html">Open the portfolio content</a></p>
+      </section>
+      <section class="content-section contact-section" id="contact" aria-labelledby="contact-title" data-fragment-src="contact.html" aria-busy="true">
+        <p class="fragment-fallback"><a href="contact.html">Open the contact details</a></p>
+      </section>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>
